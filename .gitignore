@@ -1,0 +1,17 @@
+# Python 缓存与编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 本地配置（PyCharm / VS Code）
+.idea/
+.vscode/
+
+# 运行生成的临时报告文件
+report.json
+output/
